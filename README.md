@@ -5,5 +5,5 @@ Technical report authored by Steven Van Norman for the AIAA@UCF Aviation Vehicle
 ## Files
 
 * `Technical Report AVD 2026-27.pdf` - Full report PDF
-* `Full Assembly.STEP` - Full aircraft CAD assembly in STEP format
+* `Final Assembly.STEP` - Full aircraft CAD assembly in STEP format
 * `ANSYS Wing.STEP` - Wing CAD part used as geometry in ANSYS DesignModeler
